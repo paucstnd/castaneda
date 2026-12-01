@@ -1,0 +1,40 @@
+<!DOCTYPE htmml>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <img src="https://hips.hearstapps.com/hmg-prod/images/2e55cc9f-a54e-4e48-93cd-2bc0fd2b0b27.jpeg?crop=0.666666666667xw:1xh;center,top&resize=1200:*" alt="IMG-20230619-173155" height="200" width="200">
+</head>
+<body>
+    <H1>Pauline Anne J. Castañeda</H1>
+    <p>20 yrs old</p>
+    <hr>
+    <ul>
+        <li>Volleyball </li>
+        <li>Household chores</li>
+        <li>Watching movies</li>
+    </ul>
+
+    <ol>
+        <li>Gala with friends</li>
+        <li>Kape</li>
+        <li>learn new things</li>
+    </ol>
+
+    <a href="mailto: paulinecastañeda555@gmail.com">Send an Email</a>
+
+    <br><br>
+
+    <form>
+        <label for="name" autofocus="true">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="_replyto" required><br><br>
+
+
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>
